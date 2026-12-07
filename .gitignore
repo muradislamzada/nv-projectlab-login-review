@@ -1,0 +1,4 @@
+node_modules/
+app/data/
+*.log
+__pycache__/

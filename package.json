@@ -1,0 +1,21 @@
+{
+  "name": "nv-projectlab-login-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NV ProjectLab — Login Page Security Review: intentionally vulnerable vs. hardened login app (localhost-only lab)",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start:vulnerable": "node --disable-warning=ExperimentalWarning app/vulnerable_login.js",
+    "start:secure": "node --disable-warning=ExperimentalWarning app/secure_login.js",
+    "verify": "python tests/verify_findings.py",
+    "test": "python tests/verify_findings.py"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0"
+  }
+}
